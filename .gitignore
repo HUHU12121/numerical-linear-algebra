@@ -1,0 +1,5 @@
+factor
+*.exe
+*.obj
+__pycache__/
+.venv/
